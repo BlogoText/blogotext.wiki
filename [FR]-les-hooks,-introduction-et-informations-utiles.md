@@ -1,9 +1,7 @@
-# Modules : les hooks
-
-1. Qu'est ce qu'un hook ?
-2. Comment ça fonctionne ?
-  2. 1. Au niveau du core
-  2. 2. Au niveau d'un addon
+1. Qu'est-ce qu'un hook ?
+2. Comment ça fonctionne ?  
+  2\. 1. Au niveau du core  
+  2\. 2. Au niveau d'un addon  
 3. Notes &amp; recommandations
 4. Liste des hook disponible ?
 5. Demander la création d'un hook
@@ -85,9 +83,11 @@ Pour déclarer un hook-push la syntaxe est la suivante :
 
 `hook_push( $uid_hook , $fonction , $priorité );`
 
-$uid_hook, string, voir la liste des hooks disponible (4. Liste des hook disponible)
-$fonction, string, le nom de la fonction que vous souhaitez accrocher au hook-trigger
-$priorité, int, optionnel, entre 0 et 200 (de préférence), [todo] expliquer le système de priorité
+`$uid_hook`, string, voir la liste des hooks disponible (4. Liste des hook disponible)
+
+`$fonction`, string, le nom de la fonction que vous souhaitez accrocher au hook-trigger
+
+`$priorité`, int, optionnel, entre 0 et 200 (de préférence), [todo] expliquer le système de priorité
 
 La fonction qui sera exécutée recevra un tableau en arguments, ce tableau est organisé tel que : 
 ```
@@ -98,7 +98,7 @@ array(
      ...
 ```
 N'oubliez pas de définir votre fonction, avec les arguments et le comportement qui conviennent !
-> La fonction définie par le hook-trigger, doit, quoiqu'il arrive retourner le tableau qu'elle a reçue en argument.
+> La fonction définie par le hook-trigger, doit, quoiqu'il arrive, retourner le tableau qu'elle a reçue en argument.
 
 Cas concret, l'addon qui est pris en exemple dans la partie "2. 1. Au niveau du core"
 
@@ -106,7 +106,9 @@ Cas concret, l'addon qui est pris en exemple dans la partie "2. 1. Au niveau du 
 // nous sommes dans votre addon
 // $GLOBALS['addons'][] est défini
 
-// on pousse l’exécution de la fonction addon_complement() lorsque le hook 'uid_du_hook' sera déclenché via le hook-trigger correspondant.
+// on pousse l’exécution de la fonction addon_complement()
+// lorsque le hook 'uid_du_hook' sera déclenché via le
+// hook-trigger correspondant.
 hook_push( 'uid_du_hook' , 'addon_complement' , 100 );
 
 // on défini la fonction qui sera exécutée
@@ -127,7 +129,7 @@ Dans l'exemple de la partie "2. 1. Au niveau du core", la variable envoyée en 2
 - bien que cela soit possible, éviter d'utiliser des hook-trigger au sein de vos addons
 - utiliser le système de hook si vous n'avez pas d'autres moyens de parvenir à vos objectifs
 - optimiser votre code, évitez les regex dans vos fonctions, certains hook peuvent envoyer beaucoup de données et du coup, vos fonctions peuvent ralentir le fonctionnement du core.
-- la fonction définie par le hook-trigger, doit, quoiqu'il arrive retourner le tableau qu'elle a reçue en argument.
+- la fonction définie par le hook-trigger, doit, quoiqu'il arrive, retourner le tableau qu'elle a reçue en argument.
 - Le décalage dans les numéros de variables et la position de cette même variable au sein du tableau passé en arguments est le fruit du système de "comptage" de PHP dans un tableau, nous (humain) comptons à partir de 1, php compte à partir de 0, du coup : `example( 1er_argument , 2nd_argument )` est considéré comme `example( argument_0, argument_1 )` par php;
 - éviter de passer en argument d'un hook-trigger tout ce qui est relatif à la sécurité, avoir un impact négatif sur le comportement du core ou bien encore qui pourrais modifier l'intégrité ou la structure de la base de données et des fichiers ...
 
