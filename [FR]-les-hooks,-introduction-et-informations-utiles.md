@@ -140,33 +140,33 @@ Cette liste de hook ne sera peut-être plus valable pour la version 4.0 de Blogo
 
 - **system-start**
   * Paramètres 
-    * ['0'] (string) l'UID du hook
+    * \['0'] (string) l'UID du hook
   * Utilité
     Premier hook à être lancé
 - **list_items**
   * Paramètres 
-    * ['0'] (string) l'UID du hook
-    * ['1'] (array) liste des articles/liens/commentaires...
-    * ['2'] (string) le type de contenu (articles/commentaires/links/rss)
+    * \['0'] (string) l'UID du hook
+    * \['1'] (array) liste des articles/liens/commentaires...
+    * \['2'] (string) le type de contenu (articles/commentaires/links/rss)
   * Utilité
     Permet de travailler sur les éléments après l'extraction de la base de donnée et avant les différents processus de traitement de contenus du core
 - **conversion_theme_addons_end**
   * Paramètres 
-    * ['0'] (string) l'UID du hook
-    * ['1'] (string) HTML (complet)
+    * \['0'] (string) l'UID du hook
+    * \['1'] (string) HTML (complet)
   * Utilité
     Permet de travailler sur l'ensemble du code HTML final avant l'envoie (?)
 - **before_redirection**
   * Paramètres 
-    * ['0'] (string) l'UID du hook
-    * ['1'] (string) URL de redirection
+    * \['0'] (string) l'UID du hook
+    * \['1'] (string) URL de redirection
   * Utilité
     Permet quelques actions (modifications d'URL...) avant une redirection (par ex. après qu'un visiteur ai posté un commentaire)
 - **before_show_rss_no_cache**
   **before_show_atom_no_cache**
   * Paramètres 
-    * ['0'] (string) l'UID du hook
-    * ['0'] (array) le contenu qui sera diffusé sur le flux RSS/ATOM
+    * \['0'] (string) l'UID du hook
+    * \['0'] (array) le contenu qui sera diffusé sur le flux RSS/ATOM
   * Utilité
     Permet de travailler sur le contenu des flux RSS/ATOM avant diffusion.
 
