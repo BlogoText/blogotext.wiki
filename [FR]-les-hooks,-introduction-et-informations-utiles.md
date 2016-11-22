@@ -135,7 +135,40 @@ Dans l'exemple de la partie "2. 1. Au niveau du core", la variable envoyée en 2
 
 
 ## 4. Liste des hook disponible
+### Attention !
+Cette liste de hook ne sera peut-être plus valable pour la version 4.0 de BlogoText.
 
+- **system-start**
+  * Paramètres 
+    * ['0'] (string) l'UID du hook
+  * Utilité
+    Premier hook à être lancé
+- **list_items**
+  * Paramètres 
+    * ['0'] (string) l'UID du hook
+    * ['1'] (array) liste des articles/liens/commentaires...
+    * ['2'] (string) le type de contenu (articles/commentaires/links/rss)
+  * Utilité
+    Permet de travailler sur les éléments après l'extraction de la base de donnée et avant les différents processus de traitement de contenus du core
+- **conversion_theme_addons_end**
+  * Paramètres 
+    * ['0'] (string) l'UID du hook
+    * ['1'] (string) HTML (complet)
+  * Utilité
+    Permet de travailler sur l'ensemble du code HTML final avant l'envoie (?)
+- **before_redirection**
+  * Paramètres 
+    * ['0'] (string) l'UID du hook
+    * ['1'] (string) URL de redirection
+  * Utilité
+    Permet quelques actions (modifications d'URL...) avant une redirection (par ex. après qu'un visiteur ai posté un commentaire)
+- **before_show_rss_no_cache**
+  **before_show_atom_no_cache**
+  * Paramètres 
+    * ['0'] (string) l'UID du hook
+    * ['0'] (array) le contenu qui sera diffusé sur le flux RSS/ATOM
+  * Utilité
+    Permet de travailler sur le contenu des flux RSS/ATOM avant diffusion.
 
 ## 5. Demander la création d'un hook
 Si vous avez besoin d'un hook, ou qu'un hook ait accès à certaines données, il suffit de le demander via une "issue" du github de blogotext. Soyez précis dans votre demande quant à l'endroit où il devrait être placé (ou au moment de son exécution), les données que le hook doit pouvoir traiter. N'hésitez pas aussi à expliquer la finalité du hook afin que la communauté puisse juger de sa pertinence ou vous indiquer une autre solution.
