@@ -140,6 +140,11 @@ Cette liste de hook ne sera peut-être plus valable pour la version 4.0 de Blogo
   * Paramètres 
     * \['0'] (string) l'UID du hook
   * Utilité : Premier hook à être lancé
+- **show_index**
+  * Paramètres 
+    * \['0'] (string) l'UID du hook
+    * \['1'] (string) HTML (complet)
+  * Utilité : à la fin de `afficher_index()` (// only used by the main page of the blog (not on admin) : shows main blog page.)
 - **list_items**
   * Paramètres 
     * \['0'] (string) l'UID du hook
@@ -156,7 +161,7 @@ Cette liste de hook ne sera peut-être plus valable pour la version 4.0 de Blogo
     * \['0'] (string) l'UID du hook
     * \['1'] (string) URL de redirection
   * Utilité : Permet quelques actions (modifications d'URL...) avant une redirection (par ex. après qu'un visiteur ai posté un commentaire)
-- **before_show_rss_no_cache**
+- **before_show_rss_no_cache**  
   **before_show_atom_no_cache**
   * Paramètres 
     * \['0'] (string) l'UID du hook
