@@ -27,3 +27,5 @@ If you are stuck with a **lot of errors**, use this tool which can refactor the 
 
     # Usage
     php phpcbf.phar --standard=PSR2 -np --tab-width=4 --encoding=utf-8 .
+
+! phpcbf.phar can not work with window (require diff, path...) you can add ` --no-patch`
