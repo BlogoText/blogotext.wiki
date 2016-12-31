@@ -28,7 +28,7 @@ if (!mkdir( '/plante/car/pas/possibl€/')) {
 `strpos('http:', explode('/',html_entities(trim($url), ENT_QUOTES, 2)['0']) > ($pi * ($earth / 360)));`
 est plus difficile à appréhender correctement du fait qu'il n'est pas très lisible.
 
-7) Pour la branche _dev_, lorsque la roadmap est accomplie, on _freeze_ (pas d'ajouts de fonctionnalités au _core_), on se limite au debug, peaufinage, nettoyage (commentaires, code...) et optimisations histoire d'éviter de sortir une version tous les 6 mois.
+7) Pour la branche _dev_, lorsque la roadmap est accomplie, on _freeze_ (pas d'ajouts de fonctionnalités au _core_), on se limite au debug, peaufinage, nettoyage (commentaires, code...) et optimisations, histoire d'éviter de repousser sans fin la sortie d'une nouvelle version.
 
 8) La version est numéroté tel que : `x.y.z` pour `major.minor.micro` où :
  - `major` : "rupture", incompatibilité avec les versions précédentes, changement(s) majeur(s) ;
