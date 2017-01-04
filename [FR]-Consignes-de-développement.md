@@ -11,7 +11,7 @@
 3) Si vous souhaitez supprimer du code et que vous n'avez pas le temps de tester ou que vous ne connaissez pas précisément l'impact de cette suppression, ne le supprimez pas, commentez-le ;)
 Vous pouvez aussi ajouter un commentaire :
 ```
-// `TODO Delete?`.
+// TODO Delete ?
 ```
 
 4) Mettez en place des _fallbacks_/tests, même sur des choses toutes simples, il vaut mieux un bon 
