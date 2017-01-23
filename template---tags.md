@@ -23,13 +23,13 @@ CONST `BLOGOTEXT_VERSION`
 le nom du système (BlogoText)    
 CONST `BLOGOTEXT_NAME`
 
-**{app_url}**
+**{app_url}**     
 l'url de la source de l'app (https://github.com/BoboTiG/blogotext/)
 
 ## About this site
 `{site_XXX}` relatif à toutes informations, données touchant l'intégralité du site (blog, links...)
 
-**{site_name}** _{blog_nom}_
+**{site_name}** _{blog_nom}_     
 Site name, définit dans les préférences     
 
 **{site_url}** _{racine_du_site}_    
@@ -37,9 +37,13 @@ URL du site
 CONST `URL_ROOT`
 
 **{site_description}** _{blog_description}_     
-**{site_author}** _{blog_auteur}_     
-**{site_email}**  _{blog_email}_    
+Description du site
 
+**{site_author}** _{blog_auteur}_  
+Auteur du site
+   
+**{site_email}**  _{blog_email}_    
+Email de contact
 
 ## Template
 {tpl_XXX}, relatif à tout ce qui est propre au template utilisé
@@ -51,63 +55,76 @@ URL relative du template
 **{tpl_class}**    
 class css fournissant des informations concernant le type de contenu    
 
+## feed (flux RSS/ATOM)
+
+**{rss}**    
+**{rss_comments}**    
+
+## Article
+**{article_titre}**    
+**{article_titre_page}**    
+**{article_titre_echape}**    
+**{article_chapo}**    
+**{article_contenu}**    
+**{article_heure}**    
+**{article_date}**    
+**{article_date_iso}**    
+**{article_lien}**    
+**{article_tags}**    
+**{article_tags_plain}**    
+**{nombre_commentaires}**    
+
+## commentaire
+**{commentaire_auteur}**    
+**{commentaire_auteur_lien}**    
+**{commentaire_contenu}**    
+**{commentaire_heure}**    
+**{commentaire_date}**    
+**{commentaire_date_iso}**    
+**{commentaire_email}**    
+**{commentaire_webpage}**    
+**{commentaire_ancre}**    
+**{commentaire_lien}**    
+**{commentaire_md5email}**    
+**{formulaire_commentaire}**   
+
+## Liens
+**{lien_titre}**    
+**{lien_url}**    
+**{lien_date}**    
+**{lien_date_iso}**    
+**{lien_heure}**    
+**{lien_description}**    
+**{lien_permalink}**    
+**{lien_id}**    
+**{lien_tags}**    
 
 
+## Divers
 
 **{pagination}**    
-pagination    
+Pagination    
 `lien_pagination()`
-
-**{rss}**
-**{rss_comments}**
-
-    // Blog
-
 
 **{keywords}**
 
-    // Formulaires
-**{recherche}**
-**{formulaire_commentaire}**
+## Formulaire de recherche
+**{search_form}** _{recherche}_    
+Formulaire de recherche
+ 
 
-    // Encarts
-**{commentaires_encart}**
-**{categories_encart}**
+## Encarts
 
-    // Article
-**{article_titre}**
-**{article_titre_page}**
-**{article_titre_echape}**
-**{article_chapo}**
-**{article_contenu}**
-**{article_heure}**
-**{article_date}**
-**{article_date_iso}**
-**{article_lien}**
-**{article_tags}**
-**{article_tags_plain}**
-**{nombre_commentaires}**
+**{aside_comments}** _{commentaires_encart}_     
+Encart affichant les derniers commentaires
 
-    // Commentaire
-**{commentaire_auteur}**
-**{commentaire_auteur_lien}**
-**{commentaire_contenu}**
-**{commentaire_heure}**
-**{commentaire_date}**
-**{commentaire_date_iso}**
-**{commentaire_email}**
-**{commentaire_webpage}**
-**{commentaire_ancre}**
-**{commentaire_lien}**
-**{commentaire_md5email}**
+    
+**{aside_comments}** _{categories_encart}_    
+Encart affichant les tags
 
-    // Liens
-**{lien_titre}**
-**{lien_url}**
-**{lien_date}**
-**{lien_date_iso}**
-**{lien_heure}**
-**{lien_description}**
-**{lien_permalink}**
-**{lien_id}**
-**{lien_tags}**
+## Loop/boucles
+Les boucles permettent d'afficher plusieurs éléments de même nature (article de blog, lien...)
+
+**{loop_content}{/loop_content}** _{BOUCLE_posts}{/BOUCLE_posts}_     
+
+**{loop_comments}{/loop_comments}** _{BOUCLE_commentaires}{/BOUCLE_commentaires}_     
