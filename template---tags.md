@@ -71,22 +71,47 @@ class css fournissant des informations concernant le type de contenu
 **{article_date_iso}**    
 **{article_lien}**    
 **{article_tags}**    
-**{article_tags_plain}**    
-**{nombre_commentaires}**    
+**{article_tags_plain}**     
 
 ## commentaire
-**{commentaire_auteur}**    
-**{commentaire_auteur_lien}**    
-**{commentaire_contenu}**    
+**{comments_author}** _{commentaire_auteur}_    
+L'auteur du commentaire
+
+**{comments_author_link}** _{commentaire_auteur_lien}_    
+Le lien fournit par l'auteur du commentaire
+
+**{comments_content}** _{commentaire_contenu}_    
+le commentaire en lui-même
+    
 **{commentaire_heure}**    
-**{commentaire_date}**    
-**{commentaire_date_iso}**    
+Heure du commentaire
+
+**{comments_date}** _{commentaire_date}_    
+Date du commentaire
+
+**{comments_date_iso}** _{commentaire_date_iso}    
+date du commentaire au format ISO
+
 **{commentaire_email}**    
+Email de l'auteur du commentaire
+Désactivé 
+
 **{commentaire_webpage}**    
-**{commentaire_ancre}**    
-**{commentaire_lien}**    
-**{commentaire_md5email}**    
-**{formulaire_commentaire}**   
+Useless ? différence avec {comments_author_link} ?
+
+**{comments_anchor}** _{commentaire_ancre}_    
+Ancre du commentaire
+
+**{comments_link}** _{commentaire_lien}_    
+Lien du commentaire
+
+**{nombre_commentaires}**   
+
+**{comments_hash_email}** _{commentaire_md5email}_    
+hash de l'email du commentateur, pour gravatar
+
+**{comments_form}** _{formulaire_commentaire}_    
+formulaire de soumission de commentaire
 
 ## Liens
 **{lien_titre}**    
