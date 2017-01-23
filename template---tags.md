@@ -12,8 +12,10 @@ relatif à `function, code, constante...`
 
 ***
 
+## About Blogotext
+`{app_XXX}` relatif à blogotext
 
-**{version}**    
+**{app_version}** _{version}_    
 la version de BlogoText    
 CONST `BLOGOTEXT_VERSION`
 
@@ -21,16 +23,36 @@ CONST `BLOGOTEXT_VERSION`
 le nom du système (BlogoText)    
 CONST `BLOGOTEXT_NAME`
 
+**{app_url}**
+l'url de la source de l'app (https://github.com/BoboTiG/blogotext/)
+
+## About this site
+`{site_XXX}` relatif à toutes informations, données touchant l'intégralité du site (blog, links...)
+
+**{site_name}** _{blog_nom}_
+Site name, définit dans les préférences     
+
+**{site_url}** _{racine_du_site}_    
+URL du site    
+CONST `URL_ROOT`
+
+**{site_description}** _{blog_description}_     
+**{site_author}** _{blog_auteur}_     
+**{site_email}**  _{blog_email}_    
+
+
+## Template
+{tpl_XXX}, relatif à tout ce qui est propre au template utilisé
+
 **{tpl_url_relative}** _{style}_    
 URL relative du template    
 `$GLOBALS['theme_style'] = str_replace(BT_ROOT, '', DIR_THEMES).$GLOBALS['site_theme'];`
 
-**{racine_du_site}**    
-URL du site    
-CONST `URL_ROOT`
-
 **{tpl_class}**    
 class css fournissant des informations concernant le type de contenu    
+
+
+
 
 **{pagination}**    
 pagination    
@@ -40,10 +62,8 @@ pagination
 **{rss_comments}**
 
     // Blog
-**{blog_nom}**
-**{blog_description}**
-**{blog_auteur}**
-**{blog_email}**
+
+
 **{keywords}**
 
     // Formulaires
