@@ -1,7 +1,7 @@
 Cette page est dédiée au tags disponibles pour le système de template de BlogoText.
 
-**!** Ce document est en cours de rédaction.     
-**!** Ce document est destiné à BT >= 4.0
+> **!** Ce document est en cours de rédaction.     
+> **!** Ce document est destiné à BT >= 4.0
 
 
 ***
