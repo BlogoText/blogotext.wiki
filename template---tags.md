@@ -21,7 +21,7 @@ CONST `BLOGOTEXT_VERSION`
 le nom du système (BlogoText)    
 CONST `BLOGOTEXT_NAME`
 
-**{style}**    
+**{tpl_url_relative}** _{style}_    
 URL relative du template    
 `$GLOBALS['theme_style'] = str_replace(BT_ROOT, '', DIR_THEMES).$GLOBALS['site_theme'];`
 
