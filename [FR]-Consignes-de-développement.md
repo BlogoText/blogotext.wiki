@@ -33,4 +33,4 @@ est plus difficile à appréhender correctement du fait qu'il n'est pas très li
 8) La version est numéroté tel que : `x.y.z` pour `major.minor.micro` où :
  - `major` : "rupture", incompatibilité avec les versions précédentes, changement(s) majeur(s) ;
  - `minor` : "évolution", ajout de fonctionnalité(s), ne doit pas casser la rétro-compatibilité au sein de `major` ;
- - `minor` : "debug", essentiellement des versions de maintenance et de debug, ne doit pas casser la rétro-compatibilité au sein de `micro`.
+ - `micro` : "debug", essentiellement des versions de maintenance et de debug, ne doit pas casser la rétro-compatibilité au sein de `minor`.
