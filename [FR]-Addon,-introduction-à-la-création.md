@@ -1,3 +1,7 @@
+> **!** Ce document est en cours de rédaction.
+
+***
+
 BlogoText propose un système d'addons (modules) permettant d'étendre les fonctionnalités du core afin de proposer des fonctionnalités en plus et de travailler sur les différents contenus (articles, liens...). Les addons disposent de leur propre [GitHub](https://github.com/BoboTiG/blogotext-addons), avant de vous lancer dans la création d'un addon, vérifiez qu'il n'existe pas déjà ;)
 
 Nous allons créer ensemble un addon, le plus simple qui soit, qui affichera l'heure du serveur.
@@ -14,5 +18,3 @@ Il ne faut pas grand chose pour créer un addon blogotext :
 - Dans ce dossier, créez un fichier `quel-heure-est-il.php`, ce fichier doit être en UTF-8 sans BOM.
 - Éditez ce fichier avec votre éditeur préféré (dans mon cas, notepad++)
 - Définissez la configuration de votre addon [TODO]
-
-
