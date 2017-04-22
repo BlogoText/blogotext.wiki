@@ -1,3 +1,7 @@
+> **!** Ce document est en cours de rédaction.
+
+***
+
 1. Qu'est-ce qu'un hook ?
 2. Comment ça fonctionne ?  
   2\. 1. Au niveau du core  
