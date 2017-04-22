@@ -1,7 +1,6 @@
-***
-# Ce document est en cours de rédaction !
-***
+> **!** Ce document est en cours de rédaction.
 
+***
 
 # Les Valias ?
 
