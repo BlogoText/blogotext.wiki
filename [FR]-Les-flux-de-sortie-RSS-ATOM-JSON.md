@@ -19,7 +19,7 @@ Récupère les commentaires d'un article :
 `https://blogotext.org/blog/feed.php?mode=01234567890123`     
 `01234567890123` est à remplacer par l'ID de l'article du blog.
 
-Récupère le contenu relatif à un tag : 
+Récupère le contenu relatif à un tag :      
 `https://blogotext.org/blog/feed.php?tag=nom_du_tag`   
 
 ## Formats
