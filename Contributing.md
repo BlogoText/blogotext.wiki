@@ -8,10 +8,10 @@ Always work on a dedicated branch:
 
 Before modifying code **and** pushing changes, stay up to date with the `dev` branch:
 
-// Add blogotext to upstream source
+    // Add blogotext to upstream source
     git remote add upstream https://github.com/BlogoText/blogotext.git
 
-// Now, you can refresh your fork from the souce
+    // Now, you can refresh your fork from the souce
     git pull --squash upstream dev
 
 ### Check your code
