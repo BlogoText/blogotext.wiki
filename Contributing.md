@@ -14,6 +14,8 @@ Before modifying code **and** pushing changes, stay up to date with the `dev` br
     // Now, you can refresh your fork from the souce
     git pull --squash upstream dev
 
+You can found some documentation on [help.github.com / syncing-a-fork](https://help.github.com/articles/syncing-a-fork/)
+
 ### Check your code
 
 Travis CI will do it for you, but to prevent errors you can test yourself the code:
