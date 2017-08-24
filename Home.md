@@ -1,6 +1,7 @@
 ## In english   
 Incoming, any help with translation is welcome ;)
 * [Contributing](https://github.com/BlogoText/blogotext/wiki/Contributing)
+* [Roadmap](https://github.com/BlogoText/blogotext/wiki/[EN]-Roadmap)
 
 ## En français
 * [Dev, consignes](https://github.com/BlogoText/blogotext/wiki/[FR]-Dev,-consignes)
