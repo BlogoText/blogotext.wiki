@@ -2,6 +2,7 @@
 Incoming, any help with translation is welcome ;)
 * [Contributing](https://github.com/BlogoText/blogotext/wiki/Contributing)
 * [Roadmap](https://github.com/BlogoText/blogotext/wiki/[EN]-Roadmap)
+* [Admin icon system](https://github.com/BlogoText/blogotext/wiki/Admin-template,-how-to-add-an-icon)
 
 ## En français
 * [Dev, consignes](https://github.com/BlogoText/blogotext/wiki/[FR]-Dev,-consignes)
