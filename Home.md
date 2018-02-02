@@ -12,4 +12,5 @@ Incoming, any help with translation is welcome ;)
 * [Thème, les tags](https://github.com/BlogoText/blogotext/wiki/[FR]-Thème,-les-tags)
 * [Thème, les langues](https://github.com/BlogoText/blogotext/wiki/[FR]-Thème,-les-langues)
 * [VALIAS](https://github.com/BlogoText/blogotext/wiki/[FR]-VALIAS)
+* [CAPTCHAS](https://github.com/BlogoText/blogotext/wiki/%5BFR%5D-Ajouter-un-captcha-(addons))
 
