@@ -3,6 +3,7 @@ Incoming, any help with translation is welcome ;)
 * [Contributing](https://github.com/BlogoText/blogotext/wiki/Contributing)
 * [Roadmap](https://github.com/BlogoText/blogotext/wiki/[EN]-Roadmap)
 * [Admin icon system](https://github.com/BlogoText/blogotext/wiki/[EN]-Admin-template,-how-to-add-an-icon)
+* [CAPTCHA](https://github.com/BlogoText/blogotext/wiki/%5BEN%5D-Add-a-captcha-(addons))
 
 ## En français
 * [Dev, consignes](https://github.com/BlogoText/blogotext/wiki/[FR]-Dev,-consignes)
