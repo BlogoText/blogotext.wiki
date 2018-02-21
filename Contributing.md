@@ -1,5 +1,14 @@
 **All PR are welcome :)**
 
+
+### In a few steps
+1. clone the repo with `git clone --branch dev git@github.com:BlogoText/blogotext.git`
+2. create a new branch `git checkout -b branch-name`
+3. do your work
+4. check your code (see below)
+5. `git push`
+6. Go to your github repository, and create a pull request from your branch to `dev` main repo.
+
 ### Few rules
 
 Always work on a dedicated branch:
