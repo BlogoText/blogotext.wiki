@@ -20,6 +20,7 @@ Pour savoir si le formulaire a bien été envoyé par un humain, il faut donc v�
 3. Un de ces deux entiers doit être écrit en toutes lettres. Une fonction est prévue pour ça : `en_lettres($GLOBALS['captcha']['y'])`
 4. Le token est calculé par `inc/boot.php`. On peut l'inclure au formulaire en le cachant ainsi : `hidden_input('your_input_token', $GLOBALS['captcha']['hash'])`
 
+Tout ceci peut s'afficher très rapidement avec la fonction `captcha_form()` qui ajoutera tous les éléments sus-cités.
 
 ### Vérification du captcha
 1. On récupère le résultat du calcul : 
@@ -34,4 +35,10 @@ $ua = (isset($_SERVER['HTTP_USER_AGENT'])) ? $_SERVER['HTTP_USER_AGENT'] : '';
 if ($datas['token'] != sha1($ua.$datas['captcha'])) {
 // error ! 
 }
+```
+
+Pour vous faciliter la tâche, utilisez la fonction `captcha_check()` qui retourne `true` lorsque le captcha est correct.
+Exemple : 
+```
+captcha_check($token, $captcha);
 ```
