@@ -21,6 +21,7 @@ To check a captcha, compare the token with a new hash computed from user input.
 3. Turn one of those integers in full letters. Use the function `en_lettres($GLOBALS['captcha']['y'])`
 4. Add and hide the token in the form with the function `hidden_input('your_input_token', $GLOBALS['captcha']['hash'])`
 
+you can use the function `captcha_form()` to insert the above code easily.
 
 ### check the Captcha
 1. Get the result entered by the visitor : 
@@ -36,3 +37,5 @@ if ($datas['token'] != sha1($ua.$datas['captcha'])) {
 // error ! 
 }
 ```
+
+You can use the function `captcha_check($token, $captcha)` which returns `true` if the captcha is valid instead of the whole above code.
